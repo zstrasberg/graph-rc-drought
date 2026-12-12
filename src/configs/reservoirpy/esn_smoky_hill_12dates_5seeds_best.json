@@ -1,0 +1,85 @@
+{
+  "study_name": "esn_smoky_hill_12dates_5seeds",
+  "region": "smoky_hill",
+  "best_score_spei3_nrmse": 0.6238521349003949,
+  "best_trial": 94,
+  "best_params": {
+    "units": 500,
+    "sr": 0.8802118921424863,
+    "lr": 0.45296214071401714,
+    "rc_connectivity": 0.1,
+    "input_connectivity": 1.0,
+    "input_scaling": 0.08526222653996642,
+    "ridge": 924.585613201094
+  },
+  "best_date_scores": {
+    "2006-07-01": 0.8700094222739543,
+    "2003-07-01": 0.5521093794353169,
+    "2007-07-01": 0.8277284102280348,
+    "2009-04-02": 0.9862504708385893,
+    "2004-04-01": 0.35907420637202925,
+    "2024-04-01": 0.7733028810326952,
+    "2000-09-30": 0.49975785988865995,
+    "2013-09-30": 0.5475272597016444,
+    "2004-09-30": 0.5055958947531826,
+    "2003-12-31": 0.5437453593588912,
+    "2013-12-31": 0.42527311269426155,
+    "2009-12-31": 0.5958513622274815
+  },
+  "experiment": {
+    "region": "smoky_hill",
+    "dates": [
+      "2006-07-01",
+      "2003-07-01",
+      "2007-07-01",
+      "2009-04-02",
+      "2004-04-01",
+      "2024-04-01",
+      "2000-09-30",
+      "2013-09-30",
+      "2004-09-30",
+      "2003-12-31",
+      "2013-12-31",
+      "2009-12-31"
+    ],
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "config_file": "src/configs/grc_forecast_config_clim_anom.yaml",
+    "variables": [
+      "PREC_ACC_NC",
+      "PET",
+      "T2",
+      "PSFC",
+      "NET_RADIATION",
+      "MLCAPE",
+      "WIND_2M",
+      "VPD",
+      "SNOW",
+      "SMOIS_TOP_1M",
+      "NINO34_13week",
+      "PDO_26week",
+      "AMO_26week",
+      "SPEI3",
+      "HGT"
+    ],
+    "warmup": 104,
+    "horizon": 13,
+    "ridge_n_sample_nodes": 125,
+    "ridge_sample_seed": 0,
+    "fixed": {
+      "fixed_units": null,
+      "fixed_sr": null,
+      "fixed_lr": null,
+      "fixed_rc_connectivity": null,
+      "fixed_input_connectivity": null,
+      "fixed_input_scaling": null,
+      "fixed_ridge": null
+    }
+  },
+  "n_complete_trials": 100
+}

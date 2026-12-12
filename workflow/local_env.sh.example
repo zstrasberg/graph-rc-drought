@@ -1,0 +1,18 @@
+#!/bin/bash
+# Copy this file to workflow/local_env.sh and edit the paths for your system.
+# workflow/local_env.sh is git-ignored and is sourced automatically by
+# workflow/common_paths.sh for both direct-terminal and Slurm execution.
+
+# Large input / processed datasets
+export GRAPH_RC_DATA_ROOT=/path/to/graph-rc-drought-data
+
+# Large forecast outputs and smoke-test scratch space
+export GRAPH_RC_SCRATCH_ROOT=/path/to/graph-rc-drought-scratch
+
+# Optional: explicitly select Python interpreters instead of relying on the
+# active environment or the scheduler adapter.
+# export GRAPH_RC_GRC_PYTHON=/path/to/python
+# export GRAPH_RC_HYTEST_PYTHON=/path/to/python
+
+# Existing validated result artifacts used as prerequisites by downstream analyses.
+export GRAPH_RC_REFERENCE_RESULTS_ROOT=/path/to/graph-rc-drought-results

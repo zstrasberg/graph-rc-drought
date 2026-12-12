@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local environments / editors
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# Large project data (stored externally; see README)
+data/
+scratch/
+
+# Generated model / analysis output
+results/
+figures/
+logs/
+final_code_check/
+
+# Large scientific / optimization artifacts
+*.nc
+*.nc4
+*.joblib
+*.npz
+*.npy
+*.sqlite
+*.sqlite3
+*.db
+
+# Slurm / runtime output
+slurm-*.out
+*.out
+*.err
+*.log
+
+# Local archives
+*.zip
+*.tar
+*.tar.gz
+
+# Machine-local workflow paths
+workflow/local_env.sh

@@ -1,0 +1,85 @@
+{
+  "study_name": "esn_white_yampa_12dates_5seeds",
+  "region": "white_yampa",
+  "best_score_spei3_nrmse": 0.6566759395268952,
+  "best_trial": 24,
+  "best_params": {
+    "units": 500,
+    "sr": 1.0702342953866333,
+    "lr": 0.183746538560084,
+    "rc_connectivity": 0.05,
+    "input_connectivity": 1.0,
+    "input_scaling": 0.07454457576365874,
+    "ridge": 7162.399194616627
+  },
+  "best_date_scores": {
+    "2007-07-01": 0.6110934542361139,
+    "2022-07-01": 0.7934025726197012,
+    "2016-07-01": 0.6288312571674366,
+    "2002-04-02": 0.7733251741317184,
+    "2006-04-02": 0.7440863669372932,
+    "2017-04-02": 0.9016272748763946,
+    "2000-09-30": 0.493938233553593,
+    "2007-09-30": 0.6678474214387018,
+    "2015-09-30": 0.7829679444450997,
+    "2023-12-31": 0.3539428597226127,
+    "2017-12-31": 0.7037721919305385,
+    "2007-12-31": 0.4252765232635384
+  },
+  "experiment": {
+    "region": "white_yampa",
+    "dates": [
+      "2007-07-01",
+      "2022-07-01",
+      "2016-07-01",
+      "2002-04-02",
+      "2006-04-02",
+      "2017-04-02",
+      "2000-09-30",
+      "2007-09-30",
+      "2015-09-30",
+      "2023-12-31",
+      "2017-12-31",
+      "2007-12-31"
+    ],
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "config_file": "src/configs/grc_forecast_config_clim_anom.yaml",
+    "variables": [
+      "PREC_ACC_NC",
+      "PET",
+      "T2",
+      "PSFC",
+      "NET_RADIATION",
+      "MLCAPE",
+      "WIND_2M",
+      "VPD",
+      "SNOW",
+      "SMOIS_TOP_1M",
+      "NINO34_13week",
+      "PDO_26week",
+      "AMO_26week",
+      "SPEI3",
+      "HGT"
+    ],
+    "warmup": 104,
+    "horizon": 13,
+    "ridge_n_sample_nodes": 125,
+    "ridge_sample_seed": 0,
+    "fixed": {
+      "fixed_units": null,
+      "fixed_sr": null,
+      "fixed_lr": null,
+      "fixed_rc_connectivity": null,
+      "fixed_input_connectivity": null,
+      "fixed_input_scaling": null,
+      "fixed_ridge": null
+    }
+  },
+  "n_complete_trials": 100
+}

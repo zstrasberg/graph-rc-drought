@@ -1,0 +1,29 @@
+name: torch_grc_env
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - lightning
+  - matplotlib
+  - networkx
+  - numpy
+  - optuna
+  - pandas
+  - pip
+  - python=3.11
+  - pytorch
+  - scikit-learn
+  - scipy
+  - torchaudio
+  - torchvision
+  - xarray
+  - ipykernel
+  - ipywidgets
+  - jupyter
+  - jupyterlab
+  - cftime
+  - h5netcdf
+  - h5py
+  - netcdf4
+  - pip:
+      - reservoirpy==0.4.2

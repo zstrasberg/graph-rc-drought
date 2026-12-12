@@ -1,0 +1,69 @@
+catalog_url: "https://raw.githubusercontent.com/hytest-org/hytest/main/dataset_catalog/hytest_intake_catalog.yml"
+catalog_key: "conus404-catalog"
+dataset_key: "conus404-daily-osn"
+
+output:
+  base_dir: "regions"
+  subdir: "processed"          
+  filename_template: "{region_key}_weekly_{start}_{end}.nc"  # start/end optional
+
+processing:
+  weekly_rule: "W"       # xarray resample rule
+  sum_vars: ["PREC_ACC_NC", "SNOW", "ACETLSM", "ACTR", "PET"]
+  mean_vars: ["T2", "Z", "PSFC", "NET_RADIATION", "MLCAPE", "WIND_2M", "SPEC_HUM", "REL_HUM", "VPD", "SMOIS_TOP_1M"]
+  static_vars: ["HGT", "LANDMASK", "LAKEMASK"]
+  compute_spec_hum: true
+  drop_dims: ["x_stag", "y_stag"]
+  drop_vars: ["metpy_crs"]
+
+# Optional: restrict time range
+time:
+  start: null            # e.g. "2000-01-01"
+  end: null              # e.g. "2015-12-31"
+
+regions:
+  san_joaquin:
+    name: "San Joaquin Basin"
+    bbox:
+      lat_min: 36.0
+      lat_max: 39.4
+      lon_min: -122.4
+      lon_max: -118.2
+    huc6_mask_path: "huc6_nc_files/huc6_180400_san-joaquin_conus404_mask.nc"
+
+  rio_grande_elephant_butte:
+    name: "Rio Grande - Elephant Butte Basin"
+    bbox:
+      lat_min: 30.5
+      lat_max: 38.0
+      lon_min: -109.6
+      lon_max: -104.5
+    huc6_mask_path: "huc6_nc_files/huc6_130202_rio-grande-elephant-butte_conus404_mask.nc"
+
+  smoky_hill:
+    name: "Smoky Hill Basin"
+    bbox:
+      lat_min: 38.0
+      lat_max: 40.3
+      lon_min: -103.2
+      lon_max: -96.6
+    huc6_mask_path: "huc6_nc_files/huc6_102600_smoky-hill_conus404_mask.nc"
+
+  puget_sound:
+    name: "Puget Sound Basin"
+    bbox:
+      lat_min: 44.7
+      lat_max: 51.1
+      lon_min: -126.0
+      lon_max: -118.5
+    huc6_mask_path: "huc6_nc_files/huc6_171100_puget-sound_conus404_mask.nc"
+  
+  white_yampa:
+    name: "White-Yampa Basin"
+    bbox:
+      lat_min: 36.5
+      lat_max: 42.5
+      lon_min: -112.0
+      lon_max: -104.0
+    huc6_mask_path: "huc6_nc_files/huc6_140500_white-yampa_conus404_mask.nc"
+  

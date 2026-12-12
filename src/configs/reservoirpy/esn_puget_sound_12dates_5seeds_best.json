@@ -1,0 +1,85 @@
+{
+  "study_name": "esn_puget_sound_12dates_5seeds",
+  "region": "puget_sound",
+  "best_score_spei3_nrmse": 0.6015628386486342,
+  "best_trial": 62,
+  "best_params": {
+    "units": 1000,
+    "sr": 0.8484996077636684,
+    "lr": 0.9068705111173416,
+    "rc_connectivity": 0.1,
+    "input_connectivity": 0.5,
+    "input_scaling": 0.050608137645036896,
+    "ridge": 13.701008185249867
+  },
+  "best_date_scores": {
+    "2021-07-01": 0.8683105668766528,
+    "2005-07-01": 0.7835681705914203,
+    "2012-07-01": 0.380479543196627,
+    "2014-04-02": 0.5896320595398566,
+    "2008-04-01": 0.415478357129387,
+    "2021-04-02": 0.526438501756869,
+    "2015-09-30": 0.5235222405128772,
+    "2022-09-30": 0.8852057339373095,
+    "2012-09-30": 0.46834240581216025,
+    "2011-12-31": 0.6336971781488109,
+    "2007-12-31": 0.555086002151824,
+    "2001-12-31": 0.588993304129817
+  },
+  "experiment": {
+    "region": "puget_sound",
+    "dates": [
+      "2021-07-01",
+      "2005-07-01",
+      "2012-07-01",
+      "2014-04-02",
+      "2008-04-01",
+      "2021-04-02",
+      "2015-09-30",
+      "2022-09-30",
+      "2012-09-30",
+      "2011-12-31",
+      "2007-12-31",
+      "2001-12-31"
+    ],
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "config_file": "src/configs/grc_forecast_config_clim_anom.yaml",
+    "variables": [
+      "PREC_ACC_NC",
+      "PET",
+      "T2",
+      "PSFC",
+      "NET_RADIATION",
+      "MLCAPE",
+      "WIND_2M",
+      "VPD",
+      "SNOW",
+      "SMOIS_TOP_1M",
+      "NINO34_13week",
+      "PDO_26week",
+      "AMO_26week",
+      "SPEI3",
+      "HGT"
+    ],
+    "warmup": 104,
+    "horizon": 13,
+    "ridge_n_sample_nodes": 125,
+    "ridge_sample_seed": 0,
+    "fixed": {
+      "fixed_units": null,
+      "fixed_sr": null,
+      "fixed_lr": null,
+      "fixed_rc_connectivity": null,
+      "fixed_input_connectivity": null,
+      "fixed_input_scaling": null,
+      "fixed_ridge": null
+    }
+  },
+  "n_complete_trials": 100
+}

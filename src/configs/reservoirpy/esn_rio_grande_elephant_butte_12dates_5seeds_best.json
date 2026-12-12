@@ -1,0 +1,85 @@
+{
+  "study_name": "esn_rio_grande_elephant_butte_12dates_5seeds",
+  "region": "rio_grande_elephant_butte",
+  "best_score_spei3_nrmse": 0.6096548956543241,
+  "best_trial": 46,
+  "best_params": {
+    "units": 1000,
+    "sr": 0.540999099393665,
+    "lr": 0.5253244579431408,
+    "rc_connectivity": 0.2,
+    "input_connectivity": 0.5,
+    "input_scaling": 0.05755088497801551,
+    "ridge": 948.1289412921029
+  },
+  "best_date_scores": {
+    "2018-07-01": 0.855656114119945,
+    "2009-07-01": 0.5038721832002613,
+    "2010-07-01": 0.4141520319415295,
+    "2000-04-01": 0.5618293959625704,
+    "2012-04-01": 0.5564013371262699,
+    "2001-04-02": 0.33370892574378996,
+    "2005-09-30": 1.30890461227257,
+    "2016-09-30": 0.944785957130148,
+    "2015-09-30": 0.7170749668877892,
+    "2023-12-31": 0.34659937530489626,
+    "2011-12-31": 0.3863372386387353,
+    "2002-12-31": 0.3865366095233857
+  },
+  "experiment": {
+    "region": "rio_grande_elephant_butte",
+    "dates": [
+      "2018-07-01",
+      "2009-07-01",
+      "2010-07-01",
+      "2000-04-01",
+      "2012-04-01",
+      "2001-04-02",
+      "2005-09-30",
+      "2016-09-30",
+      "2015-09-30",
+      "2023-12-31",
+      "2011-12-31",
+      "2002-12-31"
+    ],
+    "seeds": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "config_file": "src/configs/grc_forecast_config_clim_anom.yaml",
+    "variables": [
+      "PREC_ACC_NC",
+      "PET",
+      "T2",
+      "PSFC",
+      "NET_RADIATION",
+      "MLCAPE",
+      "WIND_2M",
+      "VPD",
+      "SNOW",
+      "SMOIS_TOP_1M",
+      "NINO34_13week",
+      "PDO_26week",
+      "AMO_26week",
+      "SPEI3",
+      "HGT"
+    ],
+    "warmup": 104,
+    "horizon": 13,
+    "ridge_n_sample_nodes": 125,
+    "ridge_sample_seed": 0,
+    "fixed": {
+      "fixed_units": null,
+      "fixed_sr": null,
+      "fixed_lr": null,
+      "fixed_rc_connectivity": null,
+      "fixed_input_connectivity": null,
+      "fixed_input_scaling": null,
+      "fixed_ridge": null
+    }
+  },
+  "n_complete_trials": 100
+}

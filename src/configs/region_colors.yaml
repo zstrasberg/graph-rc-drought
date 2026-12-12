@@ -1,0 +1,16 @@
+regions:
+  san_joaquin:
+    label: San Joaquin
+    color: "#4477AA"
+  rio_grande_elephant_butte:
+    label: Rio Grande–Elephant Butte
+    color: "#EE7733"
+  puget_sound:
+    label: Puget Sound
+    color: "#228833"
+  white_yampa:
+    label: White–Yampa
+    color: "#66CCEE"
+  smoky_hill:
+    label: Smoky Hill
+    color: "#CCBB44"

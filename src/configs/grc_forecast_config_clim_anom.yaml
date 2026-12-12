@@ -1,0 +1,108 @@
+constants:
+  start_date: "1980-01-01"
+  n_rollout_weeks: 13
+  n_warmup_weeks: 104
+  k_knn: 8
+  device: "cpu"
+  use_clim_anom: false
+
+  # Ridge fitting controls.
+  ridge_tol: 0.001
+  ridge_max_iter: 300
+  ridge_lsqr_threshold_gb: 1.0
+
+  # Fit ridge using a fixed spatial-node sample, while still running the
+  # reservoir over every grid cell. min(...) in Experiment handles regions
+  # with fewer than 125 valid nodes.
+  ridge_n_sample_nodes: 125
+  ridge_sample_seed: 1
+
+  # Seasonal forecasts only need autonomous rollout predictions. This avoids
+  # storing/reconstructing the full teacher-forced training period.
+  predict_train_period: false
+
+  # Requested forecast starts. The runner uses the first available weekly
+  # timestep on/after each MM-DD date.
+  forecast_start_month_days:
+    - "01-01"
+    - "04-01"
+    - "07-01"
+    - "10-01"
+
+  # Default: do not derive SPI3/SPEI3 from predicted P/PET. If SPEI3 is in
+  # var_names, the modeled SPEI3 is saved directly. If SPEI3 is not in
+  # var_names, SPEI3 is not saved unless this is set to true.
+  calculate_spei_from_predicted_p_pet: false
+
+  # Fallback method for variables not listed below.
+  default_normalization: "gridcell"
+
+  var_names:
+    - "PREC_ACC_NC"
+    - "PET"
+    - "T2"
+    - "PSFC"
+    - "NET_RADIATION"
+    - "MLCAPE"
+    - "WIND_2M"
+    - "VPD"
+    - "SNOW"
+    - "SMOIS_TOP_1M"
+    - "NINO34_13week"
+    - "PDO_26week"
+    - "AMO_26week"
+    - "SPEI3"
+    - "HGT"
+
+  normalization_methods:
+    PREC_ACC_NC: "clim_anom"
+    PET: "clim_anom"
+    T2: "clim_anom"
+    PSFC: "clim_anom"
+    NET_RADIATION: "clim_anom"
+    MLCAPE: "clim_anom"
+    WIND_2M: "clim_anom"
+    VPD: "clim_anom"
+    SNOW: "clim_anom"
+    SMOIS_TOP_1M: "clim_anom"
+    NINO34_13week: "global"
+    PDO_26week: "global"
+    AMO_26week: "global"
+    SPEI3: "gridcell"
+    HGT: "global"
+
+regions:
+  san_joaquin:
+    nfet: 10000
+    alpha: 0.8736512377802208
+    density: 0.6780651799963621
+    rho: 0.9717073106863696
+    ridge_alpha: 43074.26703317445
+
+  rio_grande_elephant_butte:
+    nfet: 5000
+    alpha: 0.8618097669084696
+    density: 0.5833325032760113
+    rho: 0.9569611960433168
+    ridge_alpha: 17069.976172197596
+
+  smoky_hill:
+    nfet: 7500
+    alpha: 0.9503151923707479
+    density: 0.7499648850293897
+    rho: 0.9518142604488619
+    ridge_alpha: 10589.563319739596
+
+  puget_sound:
+    nfet: 6000
+    alpha: 0.9409844635265783
+    density: 0.4236053473800951
+    rho: 0.9077547458142132
+    ridge_alpha: 6420.7444787168515
+
+  white_yampa:
+    nfet: 7000
+    alpha: 0.8791524093880911
+    density: 0.5926196130888595
+    rho: 0.997085936786729
+    ridge_alpha: 10031.38921167784
